@@ -4,7 +4,7 @@ from __future__ import annotations
 from contextlib import contextmanager
 import sqlite3
 from pathlib import Path
-from flask import Flask, jsonify, request
+from flask import Flask, jsonify, request, send_file
 
 ROOT = Path(__file__).resolve().parent
 DB_PATH = ROOT / "data" / "mobility.sqlite3"
@@ -90,7 +90,7 @@ def invalid_filter(error): return jsonify({"error": str(error)}), 400
 
 
 @app.get("/")
-def index(): return app.send_static_file("index.html")
+def index(): return send_file(ROOT / "index.html")
 
 
 @app.get("/api/summary")
