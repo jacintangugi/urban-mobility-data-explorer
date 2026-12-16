@@ -1,0 +1,14 @@
+{
+  "archive": "train.zip",
+  "database": "database/mobility.sqlite3",
+  "inserted": 1458541,
+  "duplicate_ids": 0,
+  "excluded_by_reason": {
+    "invalid_passenger_count": 65,
+    "outside_broad_nyc_envelope": 38
+  },
+  "suspicious_kept_by_reason": {
+    "duration_over_4_hours": 2074,
+    "estimated_speed_over_120_kmh_or_distance_over_100_km": 122
+  }
+}
